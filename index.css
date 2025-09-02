@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+
+
+}
+#child{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: cornflowerblue;
+    text-transform: capitalize;
+    background-color: black;
+    margin-top: 15px;
+    padding: 10px;
+        
+}
+ 
